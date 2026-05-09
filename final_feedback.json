@@ -1,0 +1,5946 @@
+{
+  "Prof. Sarika P. Aundhkar": {
+    "Explanation": {
+      "Excellent": 171,
+      "Very Good": 139,
+      "Good": 108,
+      "Average": 46,
+      "Poor": 12,
+      "TotalResponses": 476,
+      "WeightedScore": "2.86",
+      "Percentage": "71.59%"
+    },
+    "Presentation": {
+      "Excellent": 163,
+      "Very Good": 134,
+      "Good": 116,
+      "Average": 53,
+      "Poor": 10,
+      "TotalResponses": 476,
+      "WeightedScore": "2.81",
+      "Percentage": "70.33%"
+    },
+    "Voice": {
+      "Excellent": 164,
+      "Very Good": 129,
+      "Good": 127,
+      "Average": 48,
+      "Poor": 8,
+      "TotalResponses": 476,
+      "WeightedScore": "2.83",
+      "Percentage": "70.64%"
+    },
+    "English": {
+      "Excellent": 163,
+      "Very Good": 0,
+      "Good": 138,
+      "Average": 38,
+      "Poor": 9,
+      "TotalResponses": 348,
+      "WeightedScore": "2.78",
+      "Percentage": "69.40%"
+    },
+    "Punctuality": {
+      "Excellent": 315,
+      "Very Good": 114,
+      "Good": 236,
+      "Average": 45,
+      "Poor": 15,
+      "TotalResponses": 725,
+      "WeightedScore": "2.92",
+      "Percentage": "73.07%"
+    },
+    "Interaction": {
+      "Excellent": 168,
+      "Very Good": 128,
+      "Good": 117,
+      "Average": 42,
+      "Poor": 21,
+      "TotalResponses": 476,
+      "WeightedScore": "2.80",
+      "Percentage": "69.96%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 13,
+      "Very Good": 0,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 14,
+      "WeightedScore": "3.86",
+      "Percentage": "96.43%"
+    },
+    "Explanation_1": {
+      "Excellent": 18,
+      "Very Good": 16,
+      "Good": 21,
+      "Average": 8,
+      "Poor": 5,
+      "TotalResponses": 68,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Presentation_1": {
+      "Excellent": 16,
+      "Very Good": 14,
+      "Good": 23,
+      "Average": 11,
+      "Poor": 4,
+      "TotalResponses": 68,
+      "WeightedScore": "2.40",
+      "Percentage": "59.93%"
+    },
+    "Voice_1": {
+      "Excellent": 19,
+      "Very Good": 15,
+      "Good": 23,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.59",
+      "Percentage": "64.71%"
+    },
+    "English_1": {
+      "Excellent": 21,
+      "Very Good": 0,
+      "Good": 23,
+      "Average": 8,
+      "Poor": 3,
+      "TotalResponses": 55,
+      "WeightedScore": "2.51",
+      "Percentage": "62.73%"
+    },
+    "Punctuality_1": {
+      "Excellent": 80,
+      "Very Good": 42,
+      "Good": 63,
+      "Average": 7,
+      "Poor": 4,
+      "TotalResponses": 196,
+      "WeightedScore": "2.95",
+      "Percentage": "73.85%"
+    },
+    "Interaction_1": {
+      "Excellent": 15,
+      "Very Good": 17,
+      "Good": 19,
+      "Average": 9,
+      "Poor": 8,
+      "TotalResponses": 68,
+      "WeightedScore": "2.32",
+      "Percentage": "58.09%"
+    },
+    "Explanation_2": {
+      "Excellent": 27,
+      "Very Good": 26,
+      "Good": 13,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Presentation_2": {
+      "Excellent": 28,
+      "Very Good": 25,
+      "Good": 12,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Voice_2": {
+      "Excellent": 24,
+      "Very Good": 19,
+      "Good": 21,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "English_2": {
+      "Excellent": 26,
+      "Very Good": 0,
+      "Good": 20,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 49,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Punctuality_2": {
+      "Excellent": 28,
+      "Very Good": 0,
+      "Good": 20,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 50,
+      "WeightedScore": "3.08",
+      "Percentage": "77.00%"
+    },
+    "Interaction_2": {
+      "Excellent": 24,
+      "Very Good": 25,
+      "Good": 15,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.01",
+      "Percentage": "75.37%"
+    },
+    "Explanation_3": {
+      "Excellent": 16,
+      "Very Good": 16,
+      "Good": 21,
+      "Average": 12,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Presentation_3": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 21,
+      "Average": 14,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.38",
+      "Percentage": "59.56%"
+    },
+    "Voice_3": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 20,
+      "Average": 14,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.35",
+      "Percentage": "58.82%"
+    },
+    "English_3": {
+      "Excellent": 14,
+      "Very Good": 0,
+      "Good": 27,
+      "Average": 11,
+      "Poor": 3,
+      "TotalResponses": 55,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Punctuality_3": {
+      "Excellent": 20,
+      "Very Good": 0,
+      "Good": 21,
+      "Average": 9,
+      "Poor": 3,
+      "TotalResponses": 53,
+      "WeightedScore": "2.47",
+      "Percentage": "61.79%"
+    },
+    "Interaction_3": {
+      "Excellent": 16,
+      "Very Good": 17,
+      "Good": 20,
+      "Average": 9,
+      "Poor": 6,
+      "TotalResponses": 68,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Explanation_4": {
+      "Excellent": 47,
+      "Very Good": 17,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.63",
+      "Percentage": "90.81%"
+    },
+    "Presentation_4": {
+      "Excellent": 43,
+      "Very Good": 18,
+      "Good": 7,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.53",
+      "Percentage": "88.24%"
+    },
+    "Voice_4": {
+      "Excellent": 43,
+      "Very Good": 18,
+      "Good": 6,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.51",
+      "Percentage": "87.87%"
+    },
+    "English_4": {
+      "Excellent": 40,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 45,
+      "WeightedScore": "3.78",
+      "Percentage": "94.44%"
+    },
+    "Punctuality_4": {
+      "Excellent": 47,
+      "Very Good": 0,
+      "Good": 9,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 56,
+      "WeightedScore": "3.68",
+      "Percentage": "91.96%"
+    },
+    "Interaction_4": {
+      "Excellent": 46,
+      "Very Good": 16,
+      "Good": 6,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.59",
+      "Percentage": "89.71%"
+    },
+    "Explanation_5": {
+      "Excellent": 17,
+      "Very Good": 16,
+      "Good": 22,
+      "Average": 11,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.51",
+      "Percentage": "62.87%"
+    },
+    "Presentation_5": {
+      "Excellent": 18,
+      "Very Good": 14,
+      "Good": 22,
+      "Average": 12,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Voice_5": {
+      "Excellent": 19,
+      "Very Good": 14,
+      "Good": 24,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "English_5": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 3,
+      "TotalResponses": 51,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Punctuality_5": {
+      "Excellent": 21,
+      "Very Good": 0,
+      "Good": 23,
+      "Average": 9,
+      "Poor": 3,
+      "TotalResponses": 56,
+      "WeightedScore": "2.48",
+      "Percentage": "62.05%"
+    },
+    "Interaction_5": {
+      "Excellent": 20,
+      "Very Good": 16,
+      "Good": 20,
+      "Average": 7,
+      "Poor": 5,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Explanation_6": {
+      "Excellent": 16,
+      "Very Good": 25,
+      "Good": 18,
+      "Average": 8,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Presentation_6": {
+      "Excellent": 16,
+      "Very Good": 23,
+      "Good": 20,
+      "Average": 8,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "Voice_6": {
+      "Excellent": 14,
+      "Very Good": 22,
+      "Good": 27,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "English_6": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 30,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 50,
+      "WeightedScore": "2.62",
+      "Percentage": "65.50%"
+    },
+    "Punctuality_6": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 25,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 47,
+      "WeightedScore": "2.62",
+      "Percentage": "65.43%"
+    },
+    "Interaction_6": {
+      "Excellent": 17,
+      "Very Good": 19,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.65",
+      "Percentage": "66.18%"
+    },
+    "Punctuality_7": {
+      "Excellent": 28,
+      "Very Good": 15,
+      "Good": 19,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.94",
+      "Percentage": "73.53%"
+    },
+    "Punctuality_8": {
+      "Excellent": 32,
+      "Very Good": 17,
+      "Good": 18,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.18",
+      "Percentage": "79.41%"
+    },
+    "Punctuality_9": {
+      "Excellent": 15,
+      "Very Good": 20,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Punctuality_10": {
+      "Excellent": 41,
+      "Very Good": 14,
+      "Good": 11,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.38",
+      "Percentage": "84.56%"
+    },
+    "Punctuality_11": {
+      "Excellent": 19,
+      "Very Good": 16,
+      "Good": 27,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 128,
+      "Very Good": 97,
+      "Good": 84,
+      "Average": 24,
+      "Poor": 7,
+      "TotalResponses": 340,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 132,
+      "Very Good": 91,
+      "Good": 86,
+      "Average": 24,
+      "Poor": 7,
+      "TotalResponses": 340,
+      "WeightedScore": "2.93",
+      "Percentage": "73.31%"
+    },
+    "Query Solving": {
+      "Excellent": 132,
+      "Very Good": 80,
+      "Good": 102,
+      "Average": 15,
+      "Poor": 11,
+      "TotalResponses": 340,
+      "WeightedScore": "2.90",
+      "Percentage": "72.57%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 26,
+      "Very Good": 24,
+      "Good": 16,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.09",
+      "Percentage": "77.21%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 29,
+      "Very Good": 23,
+      "Good": 14,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Query Solving_1": {
+      "Excellent": 30,
+      "Very Good": 17,
+      "Good": 19,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.10",
+      "Percentage": "77.57%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 13,
+      "Very Good": 24,
+      "Good": 20,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.54",
+      "Percentage": "63.60%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 14,
+      "Very Good": 18,
+      "Good": 23,
+      "Average": 10,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Query Solving_2": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 26,
+      "Average": 7,
+      "Poor": 4,
+      "TotalResponses": 68,
+      "WeightedScore": "2.43",
+      "Percentage": "60.66%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 41,
+      "Very Good": 13,
+      "Good": 10,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "3.32",
+      "Percentage": "83.09%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 42,
+      "Very Good": 16,
+      "Good": 8,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.44",
+      "Percentage": "86.03%"
+    },
+    "Query Solving_3": {
+      "Excellent": 43,
+      "Very Good": 15,
+      "Good": 9,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.47",
+      "Percentage": "86.76%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 20,
+      "Very Good": 18,
+      "Good": 25,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.76",
+      "Percentage": "69.12%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 18,
+      "Very Good": 19,
+      "Good": 25,
+      "Average": 4,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Query Solving_4": {
+      "Excellent": 16,
+      "Very Good": 18,
+      "Good": 29,
+      "Average": 2,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.62",
+      "Percentage": "65.44%"
+    },
+    "Final Feedback": "75.66%"
+  },
+  "Prof. Naved. R. Ali": {
+    "Explanation": {
+      "Excellent": 171,
+      "Very Good": 139,
+      "Good": 108,
+      "Average": 46,
+      "Poor": 12,
+      "TotalResponses": 476,
+      "WeightedScore": "2.86",
+      "Percentage": "71.59%"
+    },
+    "Presentation": {
+      "Excellent": 163,
+      "Very Good": 134,
+      "Good": 116,
+      "Average": 53,
+      "Poor": 10,
+      "TotalResponses": 476,
+      "WeightedScore": "2.81",
+      "Percentage": "70.33%"
+    },
+    "Voice": {
+      "Excellent": 164,
+      "Very Good": 129,
+      "Good": 127,
+      "Average": 48,
+      "Poor": 8,
+      "TotalResponses": 476,
+      "WeightedScore": "2.83",
+      "Percentage": "70.64%"
+    },
+    "English": {
+      "Excellent": 163,
+      "Very Good": 0,
+      "Good": 138,
+      "Average": 38,
+      "Poor": 9,
+      "TotalResponses": 348,
+      "WeightedScore": "2.78",
+      "Percentage": "69.40%"
+    },
+    "Punctuality": {
+      "Excellent": 315,
+      "Very Good": 114,
+      "Good": 236,
+      "Average": 45,
+      "Poor": 15,
+      "TotalResponses": 725,
+      "WeightedScore": "2.92",
+      "Percentage": "73.07%"
+    },
+    "Interaction": {
+      "Excellent": 168,
+      "Very Good": 128,
+      "Good": 117,
+      "Average": 42,
+      "Poor": 21,
+      "TotalResponses": 476,
+      "WeightedScore": "2.80",
+      "Percentage": "69.96%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 13,
+      "Very Good": 0,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 14,
+      "WeightedScore": "3.86",
+      "Percentage": "96.43%"
+    },
+    "Explanation_1": {
+      "Excellent": 18,
+      "Very Good": 16,
+      "Good": 21,
+      "Average": 8,
+      "Poor": 5,
+      "TotalResponses": 68,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Presentation_1": {
+      "Excellent": 16,
+      "Very Good": 14,
+      "Good": 23,
+      "Average": 11,
+      "Poor": 4,
+      "TotalResponses": 68,
+      "WeightedScore": "2.40",
+      "Percentage": "59.93%"
+    },
+    "Voice_1": {
+      "Excellent": 19,
+      "Very Good": 15,
+      "Good": 23,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.59",
+      "Percentage": "64.71%"
+    },
+    "English_1": {
+      "Excellent": 21,
+      "Very Good": 0,
+      "Good": 23,
+      "Average": 8,
+      "Poor": 3,
+      "TotalResponses": 55,
+      "WeightedScore": "2.51",
+      "Percentage": "62.73%"
+    },
+    "Punctuality_1": {
+      "Excellent": 80,
+      "Very Good": 42,
+      "Good": 63,
+      "Average": 7,
+      "Poor": 4,
+      "TotalResponses": 196,
+      "WeightedScore": "2.95",
+      "Percentage": "73.85%"
+    },
+    "Interaction_1": {
+      "Excellent": 15,
+      "Very Good": 17,
+      "Good": 19,
+      "Average": 9,
+      "Poor": 8,
+      "TotalResponses": 68,
+      "WeightedScore": "2.32",
+      "Percentage": "58.09%"
+    },
+    "Explanation_2": {
+      "Excellent": 27,
+      "Very Good": 26,
+      "Good": 13,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Presentation_2": {
+      "Excellent": 28,
+      "Very Good": 25,
+      "Good": 12,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Voice_2": {
+      "Excellent": 24,
+      "Very Good": 19,
+      "Good": 21,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "English_2": {
+      "Excellent": 26,
+      "Very Good": 0,
+      "Good": 20,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 49,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Punctuality_2": {
+      "Excellent": 28,
+      "Very Good": 0,
+      "Good": 20,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 50,
+      "WeightedScore": "3.08",
+      "Percentage": "77.00%"
+    },
+    "Interaction_2": {
+      "Excellent": 24,
+      "Very Good": 25,
+      "Good": 15,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.01",
+      "Percentage": "75.37%"
+    },
+    "Explanation_3": {
+      "Excellent": 16,
+      "Very Good": 16,
+      "Good": 21,
+      "Average": 12,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Presentation_3": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 21,
+      "Average": 14,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.38",
+      "Percentage": "59.56%"
+    },
+    "Voice_3": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 20,
+      "Average": 14,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.35",
+      "Percentage": "58.82%"
+    },
+    "English_3": {
+      "Excellent": 14,
+      "Very Good": 0,
+      "Good": 27,
+      "Average": 11,
+      "Poor": 3,
+      "TotalResponses": 55,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Punctuality_3": {
+      "Excellent": 20,
+      "Very Good": 0,
+      "Good": 21,
+      "Average": 9,
+      "Poor": 3,
+      "TotalResponses": 53,
+      "WeightedScore": "2.47",
+      "Percentage": "61.79%"
+    },
+    "Interaction_3": {
+      "Excellent": 16,
+      "Very Good": 17,
+      "Good": 20,
+      "Average": 9,
+      "Poor": 6,
+      "TotalResponses": 68,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Explanation_4": {
+      "Excellent": 47,
+      "Very Good": 17,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.63",
+      "Percentage": "90.81%"
+    },
+    "Presentation_4": {
+      "Excellent": 43,
+      "Very Good": 18,
+      "Good": 7,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.53",
+      "Percentage": "88.24%"
+    },
+    "Voice_4": {
+      "Excellent": 43,
+      "Very Good": 18,
+      "Good": 6,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.51",
+      "Percentage": "87.87%"
+    },
+    "English_4": {
+      "Excellent": 40,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 45,
+      "WeightedScore": "3.78",
+      "Percentage": "94.44%"
+    },
+    "Punctuality_4": {
+      "Excellent": 47,
+      "Very Good": 0,
+      "Good": 9,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 56,
+      "WeightedScore": "3.68",
+      "Percentage": "91.96%"
+    },
+    "Interaction_4": {
+      "Excellent": 46,
+      "Very Good": 16,
+      "Good": 6,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.59",
+      "Percentage": "89.71%"
+    },
+    "Explanation_5": {
+      "Excellent": 17,
+      "Very Good": 16,
+      "Good": 22,
+      "Average": 11,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.51",
+      "Percentage": "62.87%"
+    },
+    "Presentation_5": {
+      "Excellent": 18,
+      "Very Good": 14,
+      "Good": 22,
+      "Average": 12,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Voice_5": {
+      "Excellent": 19,
+      "Very Good": 14,
+      "Good": 24,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "English_5": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 3,
+      "TotalResponses": 51,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Punctuality_5": {
+      "Excellent": 21,
+      "Very Good": 0,
+      "Good": 23,
+      "Average": 9,
+      "Poor": 3,
+      "TotalResponses": 56,
+      "WeightedScore": "2.48",
+      "Percentage": "62.05%"
+    },
+    "Interaction_5": {
+      "Excellent": 20,
+      "Very Good": 16,
+      "Good": 20,
+      "Average": 7,
+      "Poor": 5,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Explanation_6": {
+      "Excellent": 16,
+      "Very Good": 25,
+      "Good": 18,
+      "Average": 8,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Presentation_6": {
+      "Excellent": 16,
+      "Very Good": 23,
+      "Good": 20,
+      "Average": 8,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "Voice_6": {
+      "Excellent": 14,
+      "Very Good": 22,
+      "Good": 27,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "English_6": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 30,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 50,
+      "WeightedScore": "2.62",
+      "Percentage": "65.50%"
+    },
+    "Punctuality_6": {
+      "Excellent": 17,
+      "Very Good": 0,
+      "Good": 25,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 47,
+      "WeightedScore": "2.62",
+      "Percentage": "65.43%"
+    },
+    "Interaction_6": {
+      "Excellent": 17,
+      "Very Good": 19,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.65",
+      "Percentage": "66.18%"
+    },
+    "Punctuality_7": {
+      "Excellent": 28,
+      "Very Good": 15,
+      "Good": 19,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.94",
+      "Percentage": "73.53%"
+    },
+    "Punctuality_8": {
+      "Excellent": 32,
+      "Very Good": 17,
+      "Good": 18,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.18",
+      "Percentage": "79.41%"
+    },
+    "Punctuality_9": {
+      "Excellent": 15,
+      "Very Good": 20,
+      "Good": 24,
+      "Average": 7,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Punctuality_10": {
+      "Excellent": 41,
+      "Very Good": 14,
+      "Good": 11,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.38",
+      "Percentage": "84.56%"
+    },
+    "Punctuality_11": {
+      "Excellent": 19,
+      "Very Good": 16,
+      "Good": 27,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 128,
+      "Very Good": 97,
+      "Good": 84,
+      "Average": 24,
+      "Poor": 7,
+      "TotalResponses": 340,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 132,
+      "Very Good": 91,
+      "Good": 86,
+      "Average": 24,
+      "Poor": 7,
+      "TotalResponses": 340,
+      "WeightedScore": "2.93",
+      "Percentage": "73.31%"
+    },
+    "Query Solving": {
+      "Excellent": 132,
+      "Very Good": 80,
+      "Good": 102,
+      "Average": 15,
+      "Poor": 11,
+      "TotalResponses": 340,
+      "WeightedScore": "2.90",
+      "Percentage": "72.57%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 26,
+      "Very Good": 24,
+      "Good": 16,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.09",
+      "Percentage": "77.21%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 29,
+      "Very Good": 23,
+      "Good": 14,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Query Solving_1": {
+      "Excellent": 30,
+      "Very Good": 17,
+      "Good": 19,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.10",
+      "Percentage": "77.57%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 13,
+      "Very Good": 24,
+      "Good": 20,
+      "Average": 9,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.54",
+      "Percentage": "63.60%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 14,
+      "Very Good": 18,
+      "Good": 23,
+      "Average": 10,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Query Solving_2": {
+      "Excellent": 13,
+      "Very Good": 18,
+      "Good": 26,
+      "Average": 7,
+      "Poor": 4,
+      "TotalResponses": 68,
+      "WeightedScore": "2.43",
+      "Percentage": "60.66%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 41,
+      "Very Good": 13,
+      "Good": 10,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "3.32",
+      "Percentage": "83.09%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 42,
+      "Very Good": 16,
+      "Good": 8,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.44",
+      "Percentage": "86.03%"
+    },
+    "Query Solving_3": {
+      "Excellent": 43,
+      "Very Good": 15,
+      "Good": 9,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 68,
+      "WeightedScore": "3.47",
+      "Percentage": "86.76%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 20,
+      "Very Good": 18,
+      "Good": 25,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 68,
+      "WeightedScore": "2.76",
+      "Percentage": "69.12%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 18,
+      "Very Good": 19,
+      "Good": 25,
+      "Average": 4,
+      "Poor": 2,
+      "TotalResponses": 68,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Query Solving_4": {
+      "Excellent": 16,
+      "Very Good": 18,
+      "Good": 29,
+      "Average": 2,
+      "Poor": 3,
+      "TotalResponses": 68,
+      "WeightedScore": "2.62",
+      "Percentage": "65.44%"
+    },
+    "Final Feedback": "75.66%"
+  },
+  "Prof. Neha B. Mulange": {
+    "Explanation": {
+      "Excellent": 601,
+      "Very Good": 491,
+      "Good": 393,
+      "Average": 165,
+      "Poor": 44,
+      "TotalResponses": 1694,
+      "WeightedScore": "2.85",
+      "Percentage": "71.25%"
+    },
+    "Presentation": {
+      "Excellent": 573,
+      "Very Good": 477,
+      "Good": 426,
+      "Average": 180,
+      "Poor": 38,
+      "TotalResponses": 1694,
+      "WeightedScore": "2.81",
+      "Percentage": "70.17%"
+    },
+    "Voice": {
+      "Excellent": 578,
+      "Very Good": 455,
+      "Good": 462,
+      "Average": 169,
+      "Poor": 30,
+      "TotalResponses": 1694,
+      "WeightedScore": "2.82",
+      "Percentage": "70.40%"
+    },
+    "English": {
+      "Excellent": 573,
+      "Very Good": 0,
+      "Good": 503,
+      "Average": 129,
+      "Poor": 33,
+      "TotalResponses": 1238,
+      "WeightedScore": "2.77",
+      "Percentage": "69.20%"
+    },
+    "Punctuality": {
+      "Excellent": 1108,
+      "Very Good": 412,
+      "Good": 860,
+      "Average": 148,
+      "Poor": 53,
+      "TotalResponses": 2581,
+      "WeightedScore": "2.92",
+      "Percentage": "72.99%"
+    },
+    "Interaction": {
+      "Excellent": 590,
+      "Very Good": 456,
+      "Good": 427,
+      "Average": 149,
+      "Poor": 72,
+      "TotalResponses": 1694,
+      "WeightedScore": "2.79",
+      "Percentage": "69.82%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 51,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 54,
+      "WeightedScore": "3.89",
+      "Percentage": "97.22%"
+    },
+    "Explanation_1": {
+      "Excellent": 62,
+      "Very Good": 59,
+      "Good": 74,
+      "Average": 29,
+      "Poor": 18,
+      "TotalResponses": 242,
+      "WeightedScore": "2.49",
+      "Percentage": "62.19%"
+    },
+    "Presentation_1": {
+      "Excellent": 55,
+      "Very Good": 51,
+      "Good": 85,
+      "Average": 36,
+      "Poor": 15,
+      "TotalResponses": 242,
+      "WeightedScore": "2.39",
+      "Percentage": "59.81%"
+    },
+    "Voice_1": {
+      "Excellent": 66,
+      "Very Good": 54,
+      "Good": 83,
+      "Average": 32,
+      "Poor": 7,
+      "TotalResponses": 242,
+      "WeightedScore": "2.58",
+      "Percentage": "64.46%"
+    },
+    "English_1": {
+      "Excellent": 72,
+      "Very Good": 0,
+      "Good": 84,
+      "Average": 27,
+      "Poor": 11,
+      "TotalResponses": 194,
+      "WeightedScore": "2.49",
+      "Percentage": "62.24%"
+    },
+    "Punctuality_1": {
+      "Excellent": 282,
+      "Very Good": 149,
+      "Good": 231,
+      "Average": 23,
+      "Poor": 13,
+      "TotalResponses": 698,
+      "WeightedScore": "2.95",
+      "Percentage": "73.78%"
+    },
+    "Interaction_1": {
+      "Excellent": 53,
+      "Very Good": 60,
+      "Good": 68,
+      "Average": 34,
+      "Poor": 27,
+      "TotalResponses": 242,
+      "WeightedScore": "2.32",
+      "Percentage": "58.06%"
+    },
+    "Explanation_2": {
+      "Excellent": 96,
+      "Very Good": 92,
+      "Good": 47,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.14",
+      "Percentage": "78.62%"
+    },
+    "Presentation_2": {
+      "Excellent": 98,
+      "Very Good": 91,
+      "Good": 42,
+      "Average": 11,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.14",
+      "Percentage": "78.51%"
+    },
+    "Voice_2": {
+      "Excellent": 85,
+      "Very Good": 67,
+      "Good": 76,
+      "Average": 14,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "2.92",
+      "Percentage": "73.04%"
+    },
+    "English_2": {
+      "Excellent": 90,
+      "Very Good": 0,
+      "Good": 71,
+      "Average": 11,
+      "Poor": 0,
+      "TotalResponses": 172,
+      "WeightedScore": "2.98",
+      "Percentage": "74.56%"
+    },
+    "Punctuality_2": {
+      "Excellent": 98,
+      "Very Good": 0,
+      "Good": 72,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 176,
+      "WeightedScore": "3.08",
+      "Percentage": "76.99%"
+    },
+    "Interaction_2": {
+      "Excellent": 84,
+      "Very Good": 91,
+      "Good": 54,
+      "Average": 13,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.02",
+      "Percentage": "75.41%"
+    },
+    "Explanation_3": {
+      "Excellent": 55,
+      "Very Good": 57,
+      "Good": 76,
+      "Average": 43,
+      "Poor": 11,
+      "TotalResponses": 242,
+      "WeightedScore": "2.42",
+      "Percentage": "60.54%"
+    },
+    "Presentation_3": {
+      "Excellent": 45,
+      "Very Good": 65,
+      "Good": 77,
+      "Average": 47,
+      "Poor": 8,
+      "TotalResponses": 242,
+      "WeightedScore": "2.38",
+      "Percentage": "59.50%"
+    },
+    "Voice_3": {
+      "Excellent": 45,
+      "Very Good": 65,
+      "Good": 73,
+      "Average": 48,
+      "Poor": 11,
+      "TotalResponses": 242,
+      "WeightedScore": "2.35",
+      "Percentage": "58.78%"
+    },
+    "English_3": {
+      "Excellent": 49,
+      "Very Good": 0,
+      "Good": 98,
+      "Average": 36,
+      "Poor": 11,
+      "TotalResponses": 194,
+      "WeightedScore": "2.21",
+      "Percentage": "55.15%"
+    },
+    "Punctuality_3": {
+      "Excellent": 69,
+      "Very Good": 0,
+      "Good": 77,
+      "Average": 30,
+      "Poor": 11,
+      "TotalResponses": 187,
+      "WeightedScore": "2.46",
+      "Percentage": "61.50%"
+    },
+    "Interaction_3": {
+      "Excellent": 56,
+      "Very Good": 62,
+      "Good": 71,
+      "Average": 33,
+      "Poor": 20,
+      "TotalResponses": 242,
+      "WeightedScore": "2.42",
+      "Percentage": "60.43%"
+    },
+    "Explanation_4": {
+      "Excellent": 167,
+      "Very Good": 59,
+      "Good": 16,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.62",
+      "Percentage": "90.60%"
+    },
+    "Presentation_4": {
+      "Excellent": 154,
+      "Very Good": 63,
+      "Good": 25,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.53",
+      "Percentage": "88.33%"
+    },
+    "Voice_4": {
+      "Excellent": 153,
+      "Very Good": 64,
+      "Good": 21,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.51",
+      "Percentage": "87.81%"
+    },
+    "English_4": {
+      "Excellent": 144,
+      "Very Good": 0,
+      "Good": 19,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 163,
+      "WeightedScore": "3.77",
+      "Percentage": "94.17%"
+    },
+    "Punctuality_4": {
+      "Excellent": 168,
+      "Very Good": 0,
+      "Good": 32,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 200,
+      "WeightedScore": "3.68",
+      "Percentage": "92.00%"
+    },
+    "Interaction_4": {
+      "Excellent": 164,
+      "Very Good": 56,
+      "Good": 22,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.59",
+      "Percentage": "89.67%"
+    },
+    "Explanation_5": {
+      "Excellent": 60,
+      "Very Good": 54,
+      "Good": 81,
+      "Average": 39,
+      "Poor": 8,
+      "TotalResponses": 242,
+      "WeightedScore": "2.49",
+      "Percentage": "62.29%"
+    },
+    "Presentation_5": {
+      "Excellent": 63,
+      "Very Good": 47,
+      "Good": 83,
+      "Average": 41,
+      "Poor": 8,
+      "TotalResponses": 242,
+      "WeightedScore": "2.48",
+      "Percentage": "61.98%"
+    },
+    "Voice_5": {
+      "Excellent": 67,
+      "Very Good": 46,
+      "Good": 89,
+      "Average": 32,
+      "Poor": 8,
+      "TotalResponses": 242,
+      "WeightedScore": "2.55",
+      "Percentage": "63.64%"
+    },
+    "English_5": {
+      "Excellent": 60,
+      "Very Good": 0,
+      "Good": 89,
+      "Average": 23,
+      "Poor": 11,
+      "TotalResponses": 183,
+      "WeightedScore": "2.41",
+      "Percentage": "60.25%"
+    },
+    "Punctuality_5": {
+      "Excellent": 74,
+      "Very Good": 0,
+      "Good": 86,
+      "Average": 30,
+      "Poor": 11,
+      "TotalResponses": 201,
+      "WeightedScore": "2.48",
+      "Percentage": "61.94%"
+    },
+    "Interaction_5": {
+      "Excellent": 70,
+      "Very Good": 54,
+      "Good": 75,
+      "Average": 26,
+      "Poor": 17,
+      "TotalResponses": 242,
+      "WeightedScore": "2.55",
+      "Percentage": "63.84%"
+    },
+    "Explanation_6": {
+      "Excellent": 56,
+      "Very Good": 87,
+      "Good": 68,
+      "Average": 28,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "2.68",
+      "Percentage": "67.05%"
+    },
+    "Presentation_6": {
+      "Excellent": 57,
+      "Very Good": 80,
+      "Good": 75,
+      "Average": 27,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "2.67",
+      "Percentage": "66.63%"
+    },
+    "Voice_6": {
+      "Excellent": 50,
+      "Very Good": 76,
+      "Good": 99,
+      "Average": 17,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "2.66",
+      "Percentage": "66.43%"
+    },
+    "English_6": {
+      "Excellent": 60,
+      "Very Good": 0,
+      "Good": 110,
+      "Average": 10,
+      "Poor": 0,
+      "TotalResponses": 180,
+      "WeightedScore": "2.61",
+      "Percentage": "65.28%"
+    },
+    "Punctuality_6": {
+      "Excellent": 59,
+      "Very Good": 0,
+      "Good": 93,
+      "Average": 16,
+      "Poor": 0,
+      "TotalResponses": 168,
+      "WeightedScore": "2.61",
+      "Percentage": "65.18%"
+    },
+    "Interaction_6": {
+      "Excellent": 59,
+      "Very Good": 66,
+      "Good": 90,
+      "Average": 23,
+      "Poor": 4,
+      "TotalResponses": 242,
+      "WeightedScore": "2.63",
+      "Percentage": "65.81%"
+    },
+    "Punctuality_7": {
+      "Excellent": 97,
+      "Very Good": 57,
+      "Good": 68,
+      "Average": 17,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "2.94",
+      "Percentage": "73.55%"
+    },
+    "Punctuality_8": {
+      "Excellent": 113,
+      "Very Good": 61,
+      "Good": 65,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.17",
+      "Percentage": "79.34%"
+    },
+    "Punctuality_9": {
+      "Excellent": 53,
+      "Very Good": 73,
+      "Good": 86,
+      "Average": 23,
+      "Poor": 7,
+      "TotalResponses": 242,
+      "WeightedScore": "2.59",
+      "Percentage": "64.67%"
+    },
+    "Punctuality_10": {
+      "Excellent": 146,
+      "Very Good": 50,
+      "Good": 39,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.38",
+      "Percentage": "84.61%"
+    },
+    "Punctuality_11": {
+      "Excellent": 66,
+      "Very Good": 57,
+      "Good": 100,
+      "Average": 16,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "2.69",
+      "Percentage": "67.25%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 7,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 7,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 12,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 12,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 454,
+      "Very Good": 346,
+      "Good": 303,
+      "Average": 84,
+      "Poor": 23,
+      "TotalResponses": 1210,
+      "WeightedScore": "2.93",
+      "Percentage": "73.22%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 467,
+      "Very Good": 328,
+      "Good": 310,
+      "Average": 80,
+      "Poor": 25,
+      "TotalResponses": 1210,
+      "WeightedScore": "2.94",
+      "Percentage": "73.39%"
+    },
+    "Query Solving": {
+      "Excellent": 467,
+      "Very Good": 286,
+      "Good": 369,
+      "Average": 52,
+      "Poor": 36,
+      "TotalResponses": 1210,
+      "WeightedScore": "2.91",
+      "Percentage": "72.64%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 92,
+      "Very Good": 86,
+      "Good": 57,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.09",
+      "Percentage": "77.17%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 103,
+      "Very Good": 81,
+      "Good": 51,
+      "Average": 3,
+      "Poor": 4,
+      "TotalResponses": 242,
+      "WeightedScore": "3.14",
+      "Percentage": "78.51%"
+    },
+    "Query Solving_1": {
+      "Excellent": 105,
+      "Very Good": 61,
+      "Good": 69,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.09",
+      "Percentage": "77.27%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 46,
+      "Very Good": 85,
+      "Good": 72,
+      "Average": 32,
+      "Poor": 7,
+      "TotalResponses": 242,
+      "WeightedScore": "2.54",
+      "Percentage": "63.53%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 50,
+      "Very Good": 65,
+      "Good": 82,
+      "Average": 35,
+      "Poor": 10,
+      "TotalResponses": 242,
+      "WeightedScore": "2.45",
+      "Percentage": "61.36%"
+    },
+    "Query Solving_2": {
+      "Excellent": 46,
+      "Very Good": 65,
+      "Good": 94,
+      "Average": 24,
+      "Poor": 13,
+      "TotalResponses": 242,
+      "WeightedScore": "2.44",
+      "Percentage": "61.05%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 146,
+      "Very Good": 47,
+      "Good": 35,
+      "Average": 11,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "3.33",
+      "Percentage": "83.26%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 148,
+      "Very Good": 58,
+      "Good": 29,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.43",
+      "Percentage": "85.85%"
+    },
+    "Query Solving_3": {
+      "Excellent": 153,
+      "Very Good": 52,
+      "Good": 33,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 242,
+      "WeightedScore": "3.46",
+      "Percentage": "86.57%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 70,
+      "Very Good": 65,
+      "Good": 91,
+      "Average": 13,
+      "Poor": 3,
+      "TotalResponses": 242,
+      "WeightedScore": "2.77",
+      "Percentage": "69.21%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 63,
+      "Very Good": 69,
+      "Good": 91,
+      "Average": 12,
+      "Poor": 7,
+      "TotalResponses": 242,
+      "WeightedScore": "2.70",
+      "Percentage": "67.46%"
+    },
+    "Query Solving_4": {
+      "Excellent": 57,
+      "Very Good": 64,
+      "Good": 105,
+      "Average": 7,
+      "Poor": 9,
+      "TotalResponses": 242,
+      "WeightedScore": "2.63",
+      "Percentage": "65.81%"
+    },
+    "Final Feedback": "75.58%"
+  },
+  "Prof. Dhanshree D. Ghone": {
+    "Explanation": {
+      "Excellent": 596,
+      "Very Good": 482,
+      "Good": 363,
+      "Average": 157,
+      "Poor": 40,
+      "TotalResponses": 1638,
+      "WeightedScore": "2.88",
+      "Percentage": "71.93%"
+    },
+    "Presentation": {
+      "Excellent": 568,
+      "Very Good": 461,
+      "Good": 386,
+      "Average": 191,
+      "Poor": 32,
+      "TotalResponses": 1638,
+      "WeightedScore": "2.82",
+      "Percentage": "70.48%"
+    },
+    "Voice": {
+      "Excellent": 570,
+      "Very Good": 448,
+      "Good": 427,
+      "Average": 167,
+      "Poor": 26,
+      "TotalResponses": 1638,
+      "WeightedScore": "2.84",
+      "Percentage": "70.89%"
+    },
+    "English": {
+      "Excellent": 568,
+      "Very Good": 0,
+      "Good": 463,
+      "Average": 137,
+      "Poor": 30,
+      "TotalResponses": 1198,
+      "WeightedScore": "2.78",
+      "Percentage": "69.60%"
+    },
+    "Punctuality": {
+      "Excellent": 1097,
+      "Very Good": 386,
+      "Good": 792,
+      "Average": 167,
+      "Poor": 52,
+      "TotalResponses": 2494,
+      "WeightedScore": "2.93",
+      "Percentage": "73.15%"
+    },
+    "Interaction": {
+      "Excellent": 586,
+      "Very Good": 440,
+      "Good": 392,
+      "Average": 145,
+      "Poor": 75,
+      "TotalResponses": 1638,
+      "WeightedScore": "2.80",
+      "Percentage": "70.10%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 40,
+      "Very Good": 0,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 44,
+      "WeightedScore": "3.82",
+      "Percentage": "95.45%"
+    },
+    "Explanation_1": {
+      "Excellent": 64,
+      "Very Good": 53,
+      "Good": 73,
+      "Average": 27,
+      "Poor": 17,
+      "TotalResponses": 234,
+      "WeightedScore": "2.51",
+      "Percentage": "62.82%"
+    },
+    "Presentation_1": {
+      "Excellent": 57,
+      "Very Good": 47,
+      "Good": 76,
+      "Average": 41,
+      "Poor": 13,
+      "TotalResponses": 234,
+      "WeightedScore": "2.40",
+      "Percentage": "60.04%"
+    },
+    "Voice_1": {
+      "Excellent": 67,
+      "Very Good": 51,
+      "Good": 78,
+      "Average": 31,
+      "Poor": 7,
+      "TotalResponses": 234,
+      "WeightedScore": "2.60",
+      "Percentage": "64.96%"
+    },
+    "English_1": {
+      "Excellent": 75,
+      "Very Good": 0,
+      "Good": 77,
+      "Average": 29,
+      "Poor": 10,
+      "TotalResponses": 191,
+      "WeightedScore": "2.53",
+      "Percentage": "63.22%"
+    },
+    "Punctuality_1": {
+      "Excellent": 278,
+      "Very Good": 145,
+      "Good": 210,
+      "Average": 26,
+      "Poor": 15,
+      "TotalResponses": 674,
+      "WeightedScore": "2.96",
+      "Percentage": "73.92%"
+    },
+    "Interaction_1": {
+      "Excellent": 52,
+      "Very Good": 59,
+      "Good": 65,
+      "Average": 29,
+      "Poor": 29,
+      "TotalResponses": 234,
+      "WeightedScore": "2.32",
+      "Percentage": "58.12%"
+    },
+    "Explanation_2": {
+      "Excellent": 93,
+      "Very Good": 90,
+      "Good": 44,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.15",
+      "Percentage": "78.74%"
+    },
+    "Presentation_2": {
+      "Excellent": 98,
+      "Very Good": 84,
+      "Good": 42,
+      "Average": 10,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.15",
+      "Percentage": "78.85%"
+    },
+    "Voice_2": {
+      "Excellent": 83,
+      "Very Good": 66,
+      "Good": 71,
+      "Average": 14,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "2.93",
+      "Percentage": "73.29%"
+    },
+    "English_2": {
+      "Excellent": 92,
+      "Very Good": 0,
+      "Good": 69,
+      "Average": 10,
+      "Poor": 0,
+      "TotalResponses": 171,
+      "WeightedScore": "3.02",
+      "Percentage": "75.44%"
+    },
+    "Punctuality_2": {
+      "Excellent": 98,
+      "Very Good": 0,
+      "Good": 68,
+      "Average": 8,
+      "Poor": 0,
+      "TotalResponses": 174,
+      "WeightedScore": "3.08",
+      "Percentage": "77.01%"
+    },
+    "Interaction_2": {
+      "Excellent": 84,
+      "Very Good": 84,
+      "Good": 51,
+      "Average": 15,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.01",
+      "Percentage": "75.32%"
+    },
+    "Explanation_3": {
+      "Excellent": 57,
+      "Very Good": 55,
+      "Good": 71,
+      "Average": 41,
+      "Poor": 10,
+      "TotalResponses": 234,
+      "WeightedScore": "2.46",
+      "Percentage": "61.54%"
+    },
+    "Presentation_3": {
+      "Excellent": 46,
+      "Very Good": 61,
+      "Good": 70,
+      "Average": 51,
+      "Poor": 6,
+      "TotalResponses": 234,
+      "WeightedScore": "2.38",
+      "Percentage": "59.62%"
+    },
+    "Voice_3": {
+      "Excellent": 46,
+      "Very Good": 61,
+      "Good": 67,
+      "Average": 50,
+      "Poor": 10,
+      "TotalResponses": 234,
+      "WeightedScore": "2.35",
+      "Percentage": "58.87%"
+    },
+    "English_3": {
+      "Excellent": 49,
+      "Very Good": 0,
+      "Good": 91,
+      "Average": 41,
+      "Poor": 10,
+      "TotalResponses": 191,
+      "WeightedScore": "2.19",
+      "Percentage": "54.84%"
+    },
+    "Punctuality_3": {
+      "Excellent": 71,
+      "Very Good": 0,
+      "Good": 70,
+      "Average": 33,
+      "Poor": 10,
+      "TotalResponses": 184,
+      "WeightedScore": "2.48",
+      "Percentage": "62.09%"
+    },
+    "Interaction_3": {
+      "Excellent": 56,
+      "Very Good": 57,
+      "Good": 69,
+      "Average": 30,
+      "Poor": 22,
+      "TotalResponses": 234,
+      "WeightedScore": "2.41",
+      "Percentage": "60.15%"
+    },
+    "Explanation_4": {
+      "Excellent": 162,
+      "Very Good": 60,
+      "Good": 12,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.64",
+      "Percentage": "91.03%"
+    },
+    "Presentation_4": {
+      "Excellent": 147,
+      "Very Good": 63,
+      "Good": 24,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.53",
+      "Percentage": "88.14%"
+    },
+    "Voice_4": {
+      "Excellent": 148,
+      "Very Good": 62,
+      "Good": 21,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.52",
+      "Percentage": "87.93%"
+    },
+    "English_4": {
+      "Excellent": 136,
+      "Very Good": 0,
+      "Good": 16,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 152,
+      "WeightedScore": "3.79",
+      "Percentage": "94.74%"
+    },
+    "Punctuality_4": {
+      "Excellent": 161,
+      "Very Good": 0,
+      "Good": 31,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 192,
+      "WeightedScore": "3.68",
+      "Percentage": "91.93%"
+    },
+    "Interaction_4": {
+      "Excellent": 158,
+      "Very Good": 56,
+      "Good": 20,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.59",
+      "Percentage": "89.74%"
+    },
+    "Explanation_5": {
+      "Excellent": 59,
+      "Very Good": 58,
+      "Good": 73,
+      "Average": 38,
+      "Poor": 6,
+      "TotalResponses": 234,
+      "WeightedScore": "2.54",
+      "Percentage": "63.46%"
+    },
+    "Presentation_5": {
+      "Excellent": 63,
+      "Very Good": 51,
+      "Good": 71,
+      "Average": 43,
+      "Poor": 6,
+      "TotalResponses": 234,
+      "WeightedScore": "2.52",
+      "Percentage": "63.03%"
+    },
+    "Voice_5": {
+      "Excellent": 66,
+      "Very Good": 52,
+      "Good": 79,
+      "Average": 31,
+      "Poor": 6,
+      "TotalResponses": 234,
+      "WeightedScore": "2.60",
+      "Percentage": "65.06%"
+    },
+    "English_5": {
+      "Excellent": 59,
+      "Very Good": 0,
+      "Good": 79,
+      "Average": 26,
+      "Poor": 10,
+      "TotalResponses": 174,
+      "WeightedScore": "2.41",
+      "Percentage": "60.34%"
+    },
+    "Punctuality_5": {
+      "Excellent": 73,
+      "Very Good": 0,
+      "Good": 75,
+      "Average": 33,
+      "Poor": 10,
+      "TotalResponses": 191,
+      "WeightedScore": "2.49",
+      "Percentage": "62.17%"
+    },
+    "Interaction_5": {
+      "Excellent": 70,
+      "Very Good": 58,
+      "Good": 65,
+      "Average": 23,
+      "Poor": 18,
+      "TotalResponses": 234,
+      "WeightedScore": "2.59",
+      "Percentage": "64.85%"
+    },
+    "Explanation_6": {
+      "Excellent": 56,
+      "Very Good": 88,
+      "Good": 58,
+      "Average": 28,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "2.70",
+      "Percentage": "67.52%"
+    },
+    "Presentation_6": {
+      "Excellent": 55,
+      "Very Good": 81,
+      "Good": 65,
+      "Average": 29,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "2.66",
+      "Percentage": "66.45%"
+    },
+    "Voice_6": {
+      "Excellent": 48,
+      "Very Good": 78,
+      "Good": 90,
+      "Average": 18,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "2.67",
+      "Percentage": "66.67%"
+    },
+    "English_6": {
+      "Excellent": 59,
+      "Very Good": 0,
+      "Good": 100,
+      "Average": 11,
+      "Poor": 0,
+      "TotalResponses": 170,
+      "WeightedScore": "2.63",
+      "Percentage": "65.74%"
+    },
+    "Punctuality_6": {
+      "Excellent": 60,
+      "Very Good": 0,
+      "Good": 82,
+      "Average": 19,
+      "Poor": 0,
+      "TotalResponses": 161,
+      "WeightedScore": "2.63",
+      "Percentage": "65.68%"
+    },
+    "Interaction_6": {
+      "Excellent": 60,
+      "Very Good": 67,
+      "Good": 78,
+      "Average": 26,
+      "Poor": 3,
+      "TotalResponses": 234,
+      "WeightedScore": "2.66",
+      "Percentage": "66.56%"
+    },
+    "Punctuality_7": {
+      "Excellent": 99,
+      "Very Good": 48,
+      "Good": 65,
+      "Average": 18,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "2.94",
+      "Percentage": "73.50%"
+    },
+    "Punctuality_8": {
+      "Excellent": 111,
+      "Very Good": 58,
+      "Good": 61,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.18",
+      "Percentage": "79.49%"
+    },
+    "Punctuality_9": {
+      "Excellent": 52,
+      "Very Good": 67,
+      "Good": 82,
+      "Average": 26,
+      "Poor": 7,
+      "TotalResponses": 234,
+      "WeightedScore": "2.56",
+      "Percentage": "64.00%"
+    },
+    "Punctuality_10": {
+      "Excellent": 141,
+      "Very Good": 48,
+      "Good": 38,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.38",
+      "Percentage": "84.51%"
+    },
+    "Punctuality_11": {
+      "Excellent": 67,
+      "Very Good": 55,
+      "Good": 89,
+      "Average": 19,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "2.69",
+      "Percentage": "67.31%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 7,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 7,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 9,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 9,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 442,
+      "Very Good": 333,
+      "Good": 285,
+      "Average": 84,
+      "Poor": 26,
+      "TotalResponses": 1170,
+      "WeightedScore": "2.92",
+      "Percentage": "73.10%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 457,
+      "Very Good": 309,
+      "Good": 292,
+      "Average": 88,
+      "Poor": 24,
+      "TotalResponses": 1170,
+      "WeightedScore": "2.93",
+      "Percentage": "73.23%"
+    },
+    "Query Solving": {
+      "Excellent": 457,
+      "Very Good": 274,
+      "Good": 345,
+      "Average": 53,
+      "Poor": 41,
+      "TotalResponses": 1170,
+      "WeightedScore": "2.90",
+      "Percentage": "72.50%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 90,
+      "Very Good": 82,
+      "Good": 55,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.09",
+      "Percentage": "77.24%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 100,
+      "Very Good": 80,
+      "Good": 47,
+      "Average": 4,
+      "Poor": 3,
+      "TotalResponses": 234,
+      "WeightedScore": "3.15",
+      "Percentage": "78.85%"
+    },
+    "Query Solving_1": {
+      "Excellent": 105,
+      "Very Good": 58,
+      "Good": 64,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.12",
+      "Percentage": "77.88%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 45,
+      "Very Good": 83,
+      "Good": 68,
+      "Average": 31,
+      "Poor": 7,
+      "TotalResponses": 234,
+      "WeightedScore": "2.55",
+      "Percentage": "63.68%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 48,
+      "Very Good": 61,
+      "Good": 79,
+      "Average": 35,
+      "Poor": 11,
+      "TotalResponses": 234,
+      "WeightedScore": "2.43",
+      "Percentage": "60.68%"
+    },
+    "Query Solving_2": {
+      "Excellent": 45,
+      "Very Good": 61,
+      "Good": 88,
+      "Average": 25,
+      "Poor": 15,
+      "TotalResponses": 234,
+      "WeightedScore": "2.41",
+      "Percentage": "60.26%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 141,
+      "Very Good": 44,
+      "Good": 35,
+      "Average": 10,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "3.32",
+      "Percentage": "82.91%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 146,
+      "Very Good": 54,
+      "Good": 27,
+      "Average": 7,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.45",
+      "Percentage": "86.22%"
+    },
+    "Query Solving_3": {
+      "Excellent": 148,
+      "Very Good": 53,
+      "Good": 30,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 234,
+      "WeightedScore": "3.48",
+      "Percentage": "86.97%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 70,
+      "Very Good": 61,
+      "Good": 84,
+      "Average": 15,
+      "Poor": 4,
+      "TotalResponses": 234,
+      "WeightedScore": "2.76",
+      "Percentage": "69.02%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 63,
+      "Very Good": 64,
+      "Good": 84,
+      "Average": 16,
+      "Poor": 7,
+      "TotalResponses": 234,
+      "WeightedScore": "2.68",
+      "Percentage": "67.09%"
+    },
+    "Query Solving_4": {
+      "Excellent": 55,
+      "Very Good": 62,
+      "Good": 98,
+      "Average": 7,
+      "Poor": 12,
+      "TotalResponses": 234,
+      "WeightedScore": "2.60",
+      "Percentage": "65.06%"
+    },
+    "Final Feedback": "75.74%"
+  },
+  "Dr. S. P. Pingat": {
+    "Explanation": {
+      "Excellent": 342,
+      "Very Good": 278,
+      "Good": 216,
+      "Average": 92,
+      "Poor": 24,
+      "TotalResponses": 952,
+      "WeightedScore": "2.86",
+      "Percentage": "71.59%"
+    },
+    "Presentation": {
+      "Excellent": 326,
+      "Very Good": 268,
+      "Good": 232,
+      "Average": 106,
+      "Poor": 20,
+      "TotalResponses": 952,
+      "WeightedScore": "2.81",
+      "Percentage": "70.33%"
+    },
+    "Voice": {
+      "Excellent": 328,
+      "Very Good": 258,
+      "Good": 254,
+      "Average": 96,
+      "Poor": 16,
+      "TotalResponses": 952,
+      "WeightedScore": "2.83",
+      "Percentage": "70.64%"
+    },
+    "English": {
+      "Excellent": 326,
+      "Very Good": 0,
+      "Good": 276,
+      "Average": 76,
+      "Poor": 18,
+      "TotalResponses": 696,
+      "WeightedScore": "2.78",
+      "Percentage": "69.40%"
+    },
+    "Punctuality": {
+      "Excellent": 630,
+      "Very Good": 228,
+      "Good": 472,
+      "Average": 90,
+      "Poor": 30,
+      "TotalResponses": 1450,
+      "WeightedScore": "2.92",
+      "Percentage": "73.07%"
+    },
+    "Interaction": {
+      "Excellent": 336,
+      "Very Good": 256,
+      "Good": 234,
+      "Average": 84,
+      "Poor": 42,
+      "TotalResponses": 952,
+      "WeightedScore": "2.80",
+      "Percentage": "69.96%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 26,
+      "Very Good": 0,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 28,
+      "WeightedScore": "3.86",
+      "Percentage": "96.43%"
+    },
+    "Explanation_1": {
+      "Excellent": 36,
+      "Very Good": 32,
+      "Good": 42,
+      "Average": 16,
+      "Poor": 10,
+      "TotalResponses": 136,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Presentation_1": {
+      "Excellent": 32,
+      "Very Good": 28,
+      "Good": 46,
+      "Average": 22,
+      "Poor": 8,
+      "TotalResponses": 136,
+      "WeightedScore": "2.40",
+      "Percentage": "59.93%"
+    },
+    "Voice_1": {
+      "Excellent": 38,
+      "Very Good": 30,
+      "Good": 46,
+      "Average": 18,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.59",
+      "Percentage": "64.71%"
+    },
+    "English_1": {
+      "Excellent": 42,
+      "Very Good": 0,
+      "Good": 46,
+      "Average": 16,
+      "Poor": 6,
+      "TotalResponses": 110,
+      "WeightedScore": "2.51",
+      "Percentage": "62.73%"
+    },
+    "Punctuality_1": {
+      "Excellent": 160,
+      "Very Good": 84,
+      "Good": 126,
+      "Average": 14,
+      "Poor": 8,
+      "TotalResponses": 392,
+      "WeightedScore": "2.95",
+      "Percentage": "73.85%"
+    },
+    "Interaction_1": {
+      "Excellent": 30,
+      "Very Good": 34,
+      "Good": 38,
+      "Average": 18,
+      "Poor": 16,
+      "TotalResponses": 136,
+      "WeightedScore": "2.32",
+      "Percentage": "58.09%"
+    },
+    "Explanation_2": {
+      "Excellent": 54,
+      "Very Good": 52,
+      "Good": 26,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Presentation_2": {
+      "Excellent": 56,
+      "Very Good": 50,
+      "Good": 24,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Voice_2": {
+      "Excellent": 48,
+      "Very Good": 38,
+      "Good": 42,
+      "Average": 8,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "English_2": {
+      "Excellent": 52,
+      "Very Good": 0,
+      "Good": 40,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 98,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Punctuality_2": {
+      "Excellent": 56,
+      "Very Good": 0,
+      "Good": 40,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 100,
+      "WeightedScore": "3.08",
+      "Percentage": "77.00%"
+    },
+    "Interaction_2": {
+      "Excellent": 48,
+      "Very Good": 50,
+      "Good": 30,
+      "Average": 8,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.01",
+      "Percentage": "75.37%"
+    },
+    "Explanation_3": {
+      "Excellent": 32,
+      "Very Good": 32,
+      "Good": 42,
+      "Average": 24,
+      "Poor": 6,
+      "TotalResponses": 136,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Presentation_3": {
+      "Excellent": 26,
+      "Very Good": 36,
+      "Good": 42,
+      "Average": 28,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.38",
+      "Percentage": "59.56%"
+    },
+    "Voice_3": {
+      "Excellent": 26,
+      "Very Good": 36,
+      "Good": 40,
+      "Average": 28,
+      "Poor": 6,
+      "TotalResponses": 136,
+      "WeightedScore": "2.35",
+      "Percentage": "58.82%"
+    },
+    "English_3": {
+      "Excellent": 28,
+      "Very Good": 0,
+      "Good": 54,
+      "Average": 22,
+      "Poor": 6,
+      "TotalResponses": 110,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Punctuality_3": {
+      "Excellent": 40,
+      "Very Good": 0,
+      "Good": 42,
+      "Average": 18,
+      "Poor": 6,
+      "TotalResponses": 106,
+      "WeightedScore": "2.47",
+      "Percentage": "61.79%"
+    },
+    "Interaction_3": {
+      "Excellent": 32,
+      "Very Good": 34,
+      "Good": 40,
+      "Average": 18,
+      "Poor": 12,
+      "TotalResponses": 136,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Explanation_4": {
+      "Excellent": 94,
+      "Very Good": 34,
+      "Good": 8,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.63",
+      "Percentage": "90.81%"
+    },
+    "Presentation_4": {
+      "Excellent": 86,
+      "Very Good": 36,
+      "Good": 14,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.53",
+      "Percentage": "88.24%"
+    },
+    "Voice_4": {
+      "Excellent": 86,
+      "Very Good": 36,
+      "Good": 12,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.51",
+      "Percentage": "87.87%"
+    },
+    "English_4": {
+      "Excellent": 80,
+      "Very Good": 0,
+      "Good": 10,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 90,
+      "WeightedScore": "3.78",
+      "Percentage": "94.44%"
+    },
+    "Punctuality_4": {
+      "Excellent": 94,
+      "Very Good": 0,
+      "Good": 18,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 112,
+      "WeightedScore": "3.68",
+      "Percentage": "91.96%"
+    },
+    "Interaction_4": {
+      "Excellent": 92,
+      "Very Good": 32,
+      "Good": 12,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.59",
+      "Percentage": "89.71%"
+    },
+    "Explanation_5": {
+      "Excellent": 34,
+      "Very Good": 32,
+      "Good": 44,
+      "Average": 22,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.51",
+      "Percentage": "62.87%"
+    },
+    "Presentation_5": {
+      "Excellent": 36,
+      "Very Good": 28,
+      "Good": 44,
+      "Average": 24,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Voice_5": {
+      "Excellent": 38,
+      "Very Good": 28,
+      "Good": 48,
+      "Average": 18,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "English_5": {
+      "Excellent": 34,
+      "Very Good": 0,
+      "Good": 48,
+      "Average": 14,
+      "Poor": 6,
+      "TotalResponses": 102,
+      "WeightedScore": "2.41",
+      "Percentage": "60.29%"
+    },
+    "Punctuality_5": {
+      "Excellent": 42,
+      "Very Good": 0,
+      "Good": 46,
+      "Average": 18,
+      "Poor": 6,
+      "TotalResponses": 112,
+      "WeightedScore": "2.48",
+      "Percentage": "62.05%"
+    },
+    "Interaction_5": {
+      "Excellent": 40,
+      "Very Good": 32,
+      "Good": 40,
+      "Average": 14,
+      "Poor": 10,
+      "TotalResponses": 136,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Explanation_6": {
+      "Excellent": 32,
+      "Very Good": 50,
+      "Good": 36,
+      "Average": 16,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Presentation_6": {
+      "Excellent": 32,
+      "Very Good": 46,
+      "Good": 40,
+      "Average": 16,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "Voice_6": {
+      "Excellent": 28,
+      "Very Good": 44,
+      "Good": 54,
+      "Average": 10,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "2.66",
+      "Percentage": "66.54%"
+    },
+    "English_6": {
+      "Excellent": 34,
+      "Very Good": 0,
+      "Good": 60,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 100,
+      "WeightedScore": "2.62",
+      "Percentage": "65.50%"
+    },
+    "Punctuality_6": {
+      "Excellent": 34,
+      "Very Good": 0,
+      "Good": 50,
+      "Average": 10,
+      "Poor": 0,
+      "TotalResponses": 94,
+      "WeightedScore": "2.62",
+      "Percentage": "65.43%"
+    },
+    "Interaction_6": {
+      "Excellent": 34,
+      "Very Good": 38,
+      "Good": 48,
+      "Average": 14,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.65",
+      "Percentage": "66.18%"
+    },
+    "Punctuality_7": {
+      "Excellent": 56,
+      "Very Good": 30,
+      "Good": 38,
+      "Average": 10,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.94",
+      "Percentage": "73.53%"
+    },
+    "Punctuality_8": {
+      "Excellent": 64,
+      "Very Good": 34,
+      "Good": 36,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.18",
+      "Percentage": "79.41%"
+    },
+    "Punctuality_9": {
+      "Excellent": 30,
+      "Very Good": 40,
+      "Good": 48,
+      "Average": 14,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.57",
+      "Percentage": "64.34%"
+    },
+    "Punctuality_10": {
+      "Excellent": 82,
+      "Very Good": 28,
+      "Good": 22,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.38",
+      "Percentage": "84.56%"
+    },
+    "Punctuality_11": {
+      "Excellent": 38,
+      "Very Good": 32,
+      "Good": 54,
+      "Average": 10,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 4,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 6,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 6,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 256,
+      "Very Good": 194,
+      "Good": 168,
+      "Average": 48,
+      "Poor": 14,
+      "TotalResponses": 680,
+      "WeightedScore": "2.93",
+      "Percentage": "73.16%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 264,
+      "Very Good": 182,
+      "Good": 172,
+      "Average": 48,
+      "Poor": 14,
+      "TotalResponses": 680,
+      "WeightedScore": "2.93",
+      "Percentage": "73.31%"
+    },
+    "Query Solving": {
+      "Excellent": 264,
+      "Very Good": 160,
+      "Good": 204,
+      "Average": 30,
+      "Poor": 22,
+      "TotalResponses": 680,
+      "WeightedScore": "2.90",
+      "Percentage": "72.57%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 52,
+      "Very Good": 48,
+      "Good": 32,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.09",
+      "Percentage": "77.21%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 58,
+      "Very Good": 46,
+      "Good": 28,
+      "Average": 2,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "3.15",
+      "Percentage": "78.68%"
+    },
+    "Query Solving_1": {
+      "Excellent": 60,
+      "Very Good": 34,
+      "Good": 38,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.10",
+      "Percentage": "77.57%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 26,
+      "Very Good": 48,
+      "Good": 40,
+      "Average": 18,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.54",
+      "Percentage": "63.60%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 28,
+      "Very Good": 36,
+      "Good": 46,
+      "Average": 20,
+      "Poor": 6,
+      "TotalResponses": 136,
+      "WeightedScore": "2.44",
+      "Percentage": "61.03%"
+    },
+    "Query Solving_2": {
+      "Excellent": 26,
+      "Very Good": 36,
+      "Good": 52,
+      "Average": 14,
+      "Poor": 8,
+      "TotalResponses": 136,
+      "WeightedScore": "2.43",
+      "Percentage": "60.66%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 82,
+      "Very Good": 26,
+      "Good": 20,
+      "Average": 6,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "3.32",
+      "Percentage": "83.09%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 84,
+      "Very Good": 32,
+      "Good": 16,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.44",
+      "Percentage": "86.03%"
+    },
+    "Query Solving_3": {
+      "Excellent": 86,
+      "Very Good": 30,
+      "Good": 18,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 136,
+      "WeightedScore": "3.47",
+      "Percentage": "86.76%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 40,
+      "Very Good": 36,
+      "Good": 50,
+      "Average": 8,
+      "Poor": 2,
+      "TotalResponses": 136,
+      "WeightedScore": "2.76",
+      "Percentage": "69.12%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 36,
+      "Very Good": 38,
+      "Good": 50,
+      "Average": 8,
+      "Poor": 4,
+      "TotalResponses": 136,
+      "WeightedScore": "2.69",
+      "Percentage": "67.28%"
+    },
+    "Query Solving_4": {
+      "Excellent": 32,
+      "Very Good": 36,
+      "Good": 58,
+      "Average": 4,
+      "Poor": 6,
+      "TotalResponses": 136,
+      "WeightedScore": "2.62",
+      "Percentage": "65.44%"
+    },
+    "Final Feedback": "75.66%"
+  },
+  "Prof. S. S. Bhong": {
+    "Explanation": {
+      "Excellent": 49,
+      "Very Good": 35,
+      "Good": 27,
+      "Average": 24,
+      "Poor": 5,
+      "TotalResponses": 140,
+      "WeightedScore": "2.71",
+      "Percentage": "67.68%"
+    },
+    "Presentation": {
+      "Excellent": 45,
+      "Very Good": 30,
+      "Good": 36,
+      "Average": 24,
+      "Poor": 5,
+      "TotalResponses": 140,
+      "WeightedScore": "2.61",
+      "Percentage": "65.36%"
+    },
+    "Voice": {
+      "Excellent": 42,
+      "Very Good": 33,
+      "Good": 37,
+      "Average": 25,
+      "Poor": 3,
+      "TotalResponses": 140,
+      "WeightedScore": "2.61",
+      "Percentage": "65.36%"
+    },
+    "English": {
+      "Excellent": 42,
+      "Very Good": 0,
+      "Good": 44,
+      "Average": 16,
+      "Poor": 4,
+      "TotalResponses": 106,
+      "WeightedScore": "2.57",
+      "Percentage": "64.15%"
+    },
+    "Punctuality": {
+      "Excellent": 85,
+      "Very Good": 33,
+      "Good": 69,
+      "Average": 21,
+      "Poor": 5,
+      "TotalResponses": 213,
+      "WeightedScore": "2.81",
+      "Percentage": "70.19%"
+    },
+    "Interaction": {
+      "Excellent": 48,
+      "Very Good": 28,
+      "Good": 38,
+      "Average": 19,
+      "Poor": 7,
+      "TotalResponses": 140,
+      "WeightedScore": "2.65",
+      "Percentage": "66.25%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Explanation_1": {
+      "Excellent": 3,
+      "Very Good": 5,
+      "Good": 4,
+      "Average": 5,
+      "Poor": 3,
+      "TotalResponses": 20,
+      "WeightedScore": "2.00",
+      "Percentage": "50.00%"
+    },
+    "Presentation_1": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 7,
+      "Average": 5,
+      "Poor": 3,
+      "TotalResponses": 20,
+      "WeightedScore": "1.85",
+      "Percentage": "46.25%"
+    },
+    "Voice_1": {
+      "Excellent": 3,
+      "Very Good": 4,
+      "Good": 6,
+      "Average": 6,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.10",
+      "Percentage": "52.50%"
+    },
+    "English_1": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 6,
+      "Average": 4,
+      "Poor": 2,
+      "TotalResponses": 16,
+      "WeightedScore": "2.00",
+      "Percentage": "50.00%"
+    },
+    "Punctuality_1": {
+      "Excellent": 20,
+      "Very Good": 13,
+      "Good": 18,
+      "Average": 3,
+      "Poor": 2,
+      "TotalResponses": 56,
+      "WeightedScore": "2.82",
+      "Percentage": "70.54%"
+    },
+    "Interaction_1": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 6,
+      "Average": 4,
+      "Poor": 4,
+      "TotalResponses": 20,
+      "WeightedScore": "1.85",
+      "Percentage": "46.25%"
+    },
+    "Explanation_2": {
+      "Excellent": 8,
+      "Very Good": 7,
+      "Good": 4,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.10",
+      "Percentage": "77.50%"
+    },
+    "Presentation_2": {
+      "Excellent": 9,
+      "Very Good": 7,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.20",
+      "Percentage": "80.00%"
+    },
+    "Voice_2": {
+      "Excellent": 7,
+      "Very Good": 4,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.85",
+      "Percentage": "71.25%"
+    },
+    "English_2": {
+      "Excellent": 8,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 14,
+      "WeightedScore": "3.07",
+      "Percentage": "76.79%"
+    },
+    "Punctuality_2": {
+      "Excellent": 8,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 15,
+      "WeightedScore": "2.93",
+      "Percentage": "73.33%"
+    },
+    "Interaction_2": {
+      "Excellent": 8,
+      "Very Good": 5,
+      "Good": 5,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.95",
+      "Percentage": "73.75%"
+    },
+    "Explanation_3": {
+      "Excellent": 4,
+      "Very Good": 5,
+      "Good": 4,
+      "Average": 6,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.25",
+      "Percentage": "56.25%"
+    },
+    "Presentation_3": {
+      "Excellent": 3,
+      "Very Good": 4,
+      "Good": 6,
+      "Average": 6,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.10",
+      "Percentage": "52.50%"
+    },
+    "Voice_3": {
+      "Excellent": 2,
+      "Very Good": 6,
+      "Good": 4,
+      "Average": 7,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.05",
+      "Percentage": "51.25%"
+    },
+    "English_3": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 8,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 16,
+      "WeightedScore": "1.81",
+      "Percentage": "45.31%"
+    },
+    "Punctuality_3": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 14,
+      "WeightedScore": "2.14",
+      "Percentage": "53.57%"
+    },
+    "Interaction_3": {
+      "Excellent": 4,
+      "Very Good": 5,
+      "Good": 6,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.35",
+      "Percentage": "58.75%"
+    },
+    "Explanation_4": {
+      "Excellent": 16,
+      "Very Good": 2,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.70",
+      "Percentage": "92.50%"
+    },
+    "Presentation_4": {
+      "Excellent": 14,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.55",
+      "Percentage": "88.75%"
+    },
+    "Voice_4": {
+      "Excellent": 13,
+      "Very Good": 4,
+      "Good": 2,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.45",
+      "Percentage": "86.25%"
+    },
+    "English_4": {
+      "Excellent": 11,
+      "Very Good": 0,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 13,
+      "WeightedScore": "3.69",
+      "Percentage": "92.31%"
+    },
+    "Punctuality_4": {
+      "Excellent": 14,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 17,
+      "WeightedScore": "3.65",
+      "Percentage": "91.18%"
+    },
+    "Interaction_4": {
+      "Excellent": 14,
+      "Very Good": 4,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.60",
+      "Percentage": "90.00%"
+    },
+    "Explanation_5": {
+      "Excellent": 5,
+      "Very Good": 3,
+      "Good": 7,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.35",
+      "Percentage": "58.75%"
+    },
+    "Presentation_5": {
+      "Excellent": 4,
+      "Very Good": 2,
+      "Good": 9,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Voice_5": {
+      "Excellent": 4,
+      "Very Good": 4,
+      "Good": 7,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.30",
+      "Percentage": "57.50%"
+    },
+    "English_5": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 10,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 18,
+      "WeightedScore": "2.17",
+      "Percentage": "54.17%"
+    },
+    "Punctuality_5": {
+      "Excellent": 5,
+      "Very Good": 0,
+      "Good": 7,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 18,
+      "WeightedScore": "2.17",
+      "Percentage": "54.17%"
+    },
+    "Interaction_5": {
+      "Excellent": 6,
+      "Very Good": 2,
+      "Good": 8,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 20,
+      "WeightedScore": "2.45",
+      "Percentage": "61.25%"
+    },
+    "Explanation_6": {
+      "Excellent": 4,
+      "Very Good": 6,
+      "Good": 5,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.45",
+      "Percentage": "61.25%"
+    },
+    "Presentation_6": {
+      "Excellent": 3,
+      "Very Good": 6,
+      "Good": 7,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Voice_6": {
+      "Excellent": 3,
+      "Very Good": 5,
+      "Good": 9,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "English_6": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 11,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 16,
+      "WeightedScore": "2.44",
+      "Percentage": "60.94%"
+    },
+    "Punctuality_6": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 9,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 15,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Interaction_6": {
+      "Excellent": 4,
+      "Very Good": 4,
+      "Good": 8,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Punctuality_7": {
+      "Excellent": 13,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.40",
+      "Percentage": "85.00%"
+    },
+    "Punctuality_8": {
+      "Excellent": 9,
+      "Very Good": 5,
+      "Good": 5,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.10",
+      "Percentage": "77.50%"
+    },
+    "Punctuality_9": {
+      "Excellent": 1,
+      "Very Good": 7,
+      "Good": 9,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.30",
+      "Percentage": "57.50%"
+    },
+    "Punctuality_10": {
+      "Excellent": 12,
+      "Very Good": 4,
+      "Good": 2,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.30",
+      "Percentage": "82.50%"
+    },
+    "Punctuality_11": {
+      "Excellent": 4,
+      "Very Good": 6,
+      "Good": 9,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.65",
+      "Percentage": "66.25%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Practical Explanation": {
+      "Excellent": 36,
+      "Very Good": 25,
+      "Good": 27,
+      "Average": 11,
+      "Poor": 1,
+      "TotalResponses": 100,
+      "WeightedScore": "2.84",
+      "Percentage": "71.00%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 38,
+      "Very Good": 27,
+      "Good": 23,
+      "Average": 11,
+      "Poor": 1,
+      "TotalResponses": 100,
+      "WeightedScore": "2.90",
+      "Percentage": "72.50%"
+    },
+    "Query Solving": {
+      "Excellent": 39,
+      "Very Good": 24,
+      "Good": 30,
+      "Average": 6,
+      "Poor": 1,
+      "TotalResponses": 100,
+      "WeightedScore": "2.94",
+      "Percentage": "73.50%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 7,
+      "Very Good": 6,
+      "Good": 6,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.95",
+      "Percentage": "73.75%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 8,
+      "Very Good": 7,
+      "Good": 4,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.10",
+      "Percentage": "77.50%"
+    },
+    "Query Solving_1": {
+      "Excellent": 8,
+      "Very Good": 3,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.90",
+      "Percentage": "72.50%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 1,
+      "Very Good": 7,
+      "Good": 7,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 2,
+      "Very Good": 5,
+      "Good": 7,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.15",
+      "Percentage": "53.75%"
+    },
+    "Query Solving_2": {
+      "Excellent": 2,
+      "Very Good": 7,
+      "Good": 8,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 10,
+      "Very Good": 3,
+      "Good": 4,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 11,
+      "Very Good": 4,
+      "Good": 3,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.20",
+      "Percentage": "80.00%"
+    },
+    "Query Solving_3": {
+      "Excellent": 11,
+      "Very Good": 5,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "3.30",
+      "Percentage": "82.50%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 5,
+      "Very Good": 6,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.75",
+      "Percentage": "68.75%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 4,
+      "Very Good": 8,
+      "Good": 7,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.75",
+      "Percentage": "68.75%"
+    },
+    "Query Solving_4": {
+      "Excellent": 4,
+      "Very Good": 7,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 20,
+      "WeightedScore": "2.70",
+      "Percentage": "67.50%"
+    },
+    "Final Feedback": "66.93%"
+  },
+  "Prof. S. M. Kolawale": {
+    "Explanation": {
+      "Excellent": 25,
+      "Very Good": 22,
+      "Good": 14,
+      "Average": 6,
+      "Poor": 3,
+      "TotalResponses": 70,
+      "WeightedScore": "2.86",
+      "Percentage": "71.43%"
+    },
+    "Presentation": {
+      "Excellent": 25,
+      "Very Good": 21,
+      "Good": 12,
+      "Average": 9,
+      "Poor": 3,
+      "TotalResponses": 70,
+      "WeightedScore": "2.80",
+      "Percentage": "70.00%"
+    },
+    "Voice": {
+      "Excellent": 26,
+      "Very Good": 21,
+      "Good": 15,
+      "Average": 5,
+      "Poor": 3,
+      "TotalResponses": 70,
+      "WeightedScore": "2.89",
+      "Percentage": "72.14%"
+    },
+    "English": {
+      "Excellent": 25,
+      "Very Good": 0,
+      "Good": 17,
+      "Average": 4,
+      "Poor": 2,
+      "TotalResponses": 48,
+      "WeightedScore": "2.88",
+      "Percentage": "71.88%"
+    },
+    "Punctuality": {
+      "Excellent": 47,
+      "Very Good": 22,
+      "Good": 25,
+      "Average": 6,
+      "Poor": 5,
+      "TotalResponses": 105,
+      "WeightedScore": "2.95",
+      "Percentage": "73.81%"
+    },
+    "Interaction": {
+      "Excellent": 24,
+      "Very Good": 25,
+      "Good": 8,
+      "Average": 9,
+      "Poor": 4,
+      "TotalResponses": 70,
+      "WeightedScore": "2.80",
+      "Percentage": "70.00%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "2.00",
+      "Percentage": "50.00%"
+    },
+    "Explanation_1": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.90",
+      "Percentage": "72.50%"
+    },
+    "Presentation_1": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.80",
+      "Percentage": "70.00%"
+    },
+    "Voice_1": {
+      "Excellent": 4,
+      "Very Good": 4,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.20",
+      "Percentage": "80.00%"
+    },
+    "English_1": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 6,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Punctuality_1": {
+      "Excellent": 14,
+      "Very Good": 6,
+      "Good": 7,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 28,
+      "WeightedScore": "3.14",
+      "Percentage": "78.57%"
+    },
+    "Interaction_1": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 2,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.70",
+      "Percentage": "67.50%"
+    },
+    "Explanation_2": {
+      "Excellent": 4,
+      "Very Good": 5,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.30",
+      "Percentage": "82.50%"
+    },
+    "Presentation_2": {
+      "Excellent": 4,
+      "Very Good": 4,
+      "Good": 1,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.10",
+      "Percentage": "77.50%"
+    },
+    "Voice_2": {
+      "Excellent": 4,
+      "Very Good": 2,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.90",
+      "Percentage": "72.50%"
+    },
+    "English_2": {
+      "Excellent": 5,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 8,
+      "WeightedScore": "3.25",
+      "Percentage": "81.25%"
+    },
+    "Punctuality_2": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 6,
+      "WeightedScore": "3.33",
+      "Percentage": "83.33%"
+    },
+    "Interaction_2": {
+      "Excellent": 3,
+      "Very Good": 5,
+      "Good": 1,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Explanation_3": {
+      "Excellent": 3,
+      "Very Good": 1,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 2,
+      "TotalResponses": 10,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Presentation_3": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 1,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Voice_3": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 1,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.30",
+      "Percentage": "57.50%"
+    },
+    "English_3": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 2,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 8,
+      "WeightedScore": "2.25",
+      "Percentage": "56.25%"
+    },
+    "Punctuality_3": {
+      "Excellent": 4,
+      "Very Good": 0,
+      "Good": 1,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 8,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Interaction_3": {
+      "Excellent": 2,
+      "Very Good": 4,
+      "Good": 0,
+      "Average": 2,
+      "Poor": 2,
+      "TotalResponses": 10,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Explanation_4": {
+      "Excellent": 7,
+      "Very Good": 3,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.70",
+      "Percentage": "92.50%"
+    },
+    "Presentation_4": {
+      "Excellent": 7,
+      "Very Good": 2,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.60",
+      "Percentage": "90.00%"
+    },
+    "Voice_4": {
+      "Excellent": 7,
+      "Very Good": 2,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.60",
+      "Percentage": "90.00%"
+    },
+    "English_4": {
+      "Excellent": 7,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 7,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Punctuality_4": {
+      "Excellent": 7,
+      "Very Good": 0,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 8,
+      "WeightedScore": "3.75",
+      "Percentage": "93.75%"
+    },
+    "Interaction_4": {
+      "Excellent": 7,
+      "Very Good": 3,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.70",
+      "Percentage": "92.50%"
+    },
+    "Explanation_5": {
+      "Excellent": 2,
+      "Very Good": 2,
+      "Good": 3,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.20",
+      "Percentage": "55.00%"
+    },
+    "Presentation_5": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 2,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Voice_5": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "English_5": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 2,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 7,
+      "WeightedScore": "2.43",
+      "Percentage": "60.71%"
+    },
+    "Punctuality_5": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 8,
+      "WeightedScore": "2.38",
+      "Percentage": "59.38%"
+    },
+    "Interaction_5": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 1,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Explanation_6": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Presentation_6": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Voice_6": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.70",
+      "Percentage": "67.50%"
+    },
+    "English_6": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 6,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 8,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Punctuality_6": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 4,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 7,
+      "WeightedScore": "2.43",
+      "Percentage": "60.71%"
+    },
+    "Interaction_6": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Punctuality_7": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "2.80",
+      "Percentage": "70.00%"
+    },
+    "Punctuality_8": {
+      "Excellent": 5,
+      "Very Good": 4,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.40",
+      "Percentage": "85.00%"
+    },
+    "Punctuality_9": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 2,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.60",
+      "Percentage": "65.00%"
+    },
+    "Punctuality_10": {
+      "Excellent": 8,
+      "Very Good": 1,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.70",
+      "Percentage": "92.50%"
+    },
+    "Punctuality_11": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.60",
+      "Percentage": "65.00%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 0,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 0,
+      "WeightedScore": 0,
+      "Percentage": 0
+    },
+    "Practical Explanation": {
+      "Excellent": 21,
+      "Very Good": 18,
+      "Good": 7,
+      "Average": 1,
+      "Poor": 3,
+      "TotalResponses": 50,
+      "WeightedScore": "3.06",
+      "Percentage": "76.50%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 19,
+      "Very Good": 20,
+      "Good": 5,
+      "Average": 4,
+      "Poor": 2,
+      "TotalResponses": 50,
+      "WeightedScore": "3.00",
+      "Percentage": "75.00%"
+    },
+    "Query Solving": {
+      "Excellent": 19,
+      "Very Good": 16,
+      "Good": 8,
+      "Average": 3,
+      "Poor": 4,
+      "TotalResponses": 50,
+      "WeightedScore": "2.86",
+      "Percentage": "71.50%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 5,
+      "Very Good": 4,
+      "Good": 1,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.40",
+      "Percentage": "85.00%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 4,
+      "Very Good": 6,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.40",
+      "Percentage": "85.00%"
+    },
+    "Query Solving_1": {
+      "Excellent": 4,
+      "Very Good": 6,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.40",
+      "Percentage": "85.00%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 2,
+      "Very Good": 4,
+      "Good": 2,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 2,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.30",
+      "Percentage": "57.50%"
+    },
+    "Query Solving_2": {
+      "Excellent": 2,
+      "Very Good": 3,
+      "Good": 1,
+      "Average": 2,
+      "Poor": 2,
+      "TotalResponses": 10,
+      "WeightedScore": "2.10",
+      "Percentage": "52.50%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 8,
+      "Very Good": 2,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.80",
+      "Percentage": "95.00%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 8,
+      "Very Good": 2,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.80",
+      "Percentage": "95.00%"
+    },
+    "Query Solving_3": {
+      "Excellent": 8,
+      "Very Good": 2,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 10,
+      "WeightedScore": "3.80",
+      "Percentage": "95.00%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 3,
+      "Very Good": 3,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.70",
+      "Percentage": "67.50%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 3,
+      "Very Good": 2,
+      "Good": 3,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Query Solving_4": {
+      "Excellent": 2,
+      "Very Good": 2,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 10,
+      "WeightedScore": "2.40",
+      "Percentage": "60.00%"
+    },
+    "Final Feedback": "71.96%"
+  },
+  "Prof. Naved R. Ali": {
+    "Explanation": {
+      "Excellent": 97,
+      "Very Good": 82,
+      "Good": 67,
+      "Average": 16,
+      "Poor": 4,
+      "TotalResponses": 266,
+      "WeightedScore": "2.95",
+      "Percentage": "73.68%"
+    },
+    "Presentation": {
+      "Excellent": 93,
+      "Very Good": 83,
+      "Good": 68,
+      "Average": 20,
+      "Poor": 2,
+      "TotalResponses": 266,
+      "WeightedScore": "2.92",
+      "Percentage": "73.03%"
+    },
+    "Voice": {
+      "Excellent": 96,
+      "Very Good": 75,
+      "Good": 75,
+      "Average": 18,
+      "Poor": 2,
+      "TotalResponses": 266,
+      "WeightedScore": "2.92",
+      "Percentage": "73.03%"
+    },
+    "English": {
+      "Excellent": 96,
+      "Very Good": 0,
+      "Good": 77,
+      "Average": 18,
+      "Poor": 3,
+      "TotalResponses": 194,
+      "WeightedScore": "2.87",
+      "Percentage": "71.65%"
+    },
+    "Punctuality": {
+      "Excellent": 183,
+      "Very Good": 59,
+      "Good": 142,
+      "Average": 18,
+      "Poor": 5,
+      "TotalResponses": 407,
+      "WeightedScore": "2.98",
+      "Percentage": "74.39%"
+    },
+    "Interaction": {
+      "Excellent": 96,
+      "Very Good": 75,
+      "Good": 71,
+      "Average": 14,
+      "Poor": 10,
+      "TotalResponses": 266,
+      "WeightedScore": "2.88",
+      "Percentage": "71.90%"
+    },
+    "Any Other Suggestion": {
+      "Excellent": 13,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 13,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Explanation_1": {
+      "Excellent": 12,
+      "Very Good": 8,
+      "Good": 13,
+      "Average": 3,
+      "Poor": 2,
+      "TotalResponses": 38,
+      "WeightedScore": "2.66",
+      "Percentage": "66.45%"
+    },
+    "Presentation_1": {
+      "Excellent": 10,
+      "Very Good": 9,
+      "Good": 13,
+      "Average": 5,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.58",
+      "Percentage": "64.47%"
+    },
+    "Voice_1": {
+      "Excellent": 12,
+      "Very Good": 7,
+      "Good": 15,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.68",
+      "Percentage": "67.11%"
+    },
+    "English_1": {
+      "Excellent": 14,
+      "Very Good": 0,
+      "Good": 14,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 33,
+      "WeightedScore": "2.67",
+      "Percentage": "66.67%"
+    },
+    "Punctuality_1": {
+      "Excellent": 46,
+      "Very Good": 23,
+      "Good": 38,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 112,
+      "WeightedScore": "2.97",
+      "Percentage": "74.33%"
+    },
+    "Interaction_1": {
+      "Excellent": 9,
+      "Very Good": 11,
+      "Good": 11,
+      "Average": 3,
+      "Poor": 4,
+      "TotalResponses": 38,
+      "WeightedScore": "2.47",
+      "Percentage": "61.84%"
+    },
+    "Explanation_2": {
+      "Excellent": 15,
+      "Very Good": 14,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.13",
+      "Percentage": "78.29%"
+    },
+    "Presentation_2": {
+      "Excellent": 15,
+      "Very Good": 14,
+      "Good": 8,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.13",
+      "Percentage": "78.29%"
+    },
+    "Voice_2": {
+      "Excellent": 13,
+      "Very Good": 13,
+      "Good": 10,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.97",
+      "Percentage": "74.34%"
+    },
+    "English_2": {
+      "Excellent": 13,
+      "Very Good": 0,
+      "Good": 12,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 27,
+      "WeightedScore": "2.89",
+      "Percentage": "72.22%"
+    },
+    "Punctuality_2": {
+      "Excellent": 16,
+      "Very Good": 0,
+      "Good": 13,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 29,
+      "WeightedScore": "3.10",
+      "Percentage": "77.59%"
+    },
+    "Interaction_2": {
+      "Excellent": 13,
+      "Very Good": 15,
+      "Good": 9,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.05",
+      "Percentage": "76.32%"
+    },
+    "Explanation_3": {
+      "Excellent": 9,
+      "Very Good": 10,
+      "Good": 14,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.61",
+      "Percentage": "65.13%"
+    },
+    "Presentation_3": {
+      "Excellent": 8,
+      "Very Good": 11,
+      "Good": 14,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.58",
+      "Percentage": "64.47%"
+    },
+    "Voice_3": {
+      "Excellent": 8,
+      "Very Good": 10,
+      "Good": 15,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.53",
+      "Percentage": "63.16%"
+    },
+    "English_3": {
+      "Excellent": 9,
+      "Very Good": 0,
+      "Good": 17,
+      "Average": 4,
+      "Poor": 1,
+      "TotalResponses": 31,
+      "WeightedScore": "2.39",
+      "Percentage": "59.68%"
+    },
+    "Punctuality_3": {
+      "Excellent": 12,
+      "Very Good": 0,
+      "Good": 15,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 31,
+      "WeightedScore": "2.61",
+      "Percentage": "65.32%"
+    },
+    "Interaction_3": {
+      "Excellent": 10,
+      "Very Good": 8,
+      "Good": 14,
+      "Average": 3,
+      "Poor": 3,
+      "TotalResponses": 38,
+      "WeightedScore": "2.50",
+      "Percentage": "62.50%"
+    },
+    "Explanation_4": {
+      "Excellent": 24,
+      "Very Good": 12,
+      "Good": 2,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.58",
+      "Percentage": "89.47%"
+    },
+    "Presentation_4": {
+      "Excellent": 22,
+      "Very Good": 13,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.50",
+      "Percentage": "87.50%"
+    },
+    "Voice_4": {
+      "Excellent": 23,
+      "Very Good": 12,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.53",
+      "Percentage": "88.16%"
+    },
+    "English_4": {
+      "Excellent": 22,
+      "Very Good": 0,
+      "Good": 3,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 25,
+      "WeightedScore": "3.76",
+      "Percentage": "94.00%"
+    },
+    "Punctuality_4": {
+      "Excellent": 26,
+      "Very Good": 0,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 31,
+      "WeightedScore": "3.68",
+      "Percentage": "91.94%"
+    },
+    "Interaction_4": {
+      "Excellent": 25,
+      "Very Good": 9,
+      "Good": 4,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.55",
+      "Percentage": "88.82%"
+    },
+    "Explanation_5": {
+      "Excellent": 10,
+      "Very Good": 11,
+      "Good": 12,
+      "Average": 5,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.68",
+      "Percentage": "67.11%"
+    },
+    "Presentation_5": {
+      "Excellent": 11,
+      "Very Good": 10,
+      "Good": 11,
+      "Average": 6,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.68",
+      "Percentage": "67.11%"
+    },
+    "Voice_5": {
+      "Excellent": 12,
+      "Very Good": 8,
+      "Good": 14,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.74",
+      "Percentage": "68.42%"
+    },
+    "English_5": {
+      "Excellent": 10,
+      "Very Good": 0,
+      "Good": 12,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 26,
+      "WeightedScore": "2.58",
+      "Percentage": "64.42%"
+    },
+    "Punctuality_5": {
+      "Excellent": 13,
+      "Very Good": 0,
+      "Good": 13,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 30,
+      "WeightedScore": "2.70",
+      "Percentage": "67.50%"
+    },
+    "Interaction_5": {
+      "Excellent": 11,
+      "Very Good": 11,
+      "Good": 11,
+      "Average": 2,
+      "Poor": 3,
+      "TotalResponses": 38,
+      "WeightedScore": "2.66",
+      "Percentage": "66.45%"
+    },
+    "Explanation_6": {
+      "Excellent": 10,
+      "Very Good": 16,
+      "Good": 10,
+      "Average": 1,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.87",
+      "Percentage": "71.71%"
+    },
+    "Presentation_6": {
+      "Excellent": 11,
+      "Very Good": 14,
+      "Good": 10,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.84",
+      "Percentage": "71.05%"
+    },
+    "Voice_6": {
+      "Excellent": 9,
+      "Very Good": 14,
+      "Good": 13,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.79",
+      "Percentage": "69.74%"
+    },
+    "English_6": {
+      "Excellent": 11,
+      "Very Good": 0,
+      "Good": 13,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 26,
+      "WeightedScore": "2.77",
+      "Percentage": "69.23%"
+    },
+    "Punctuality_6": {
+      "Excellent": 11,
+      "Very Good": 0,
+      "Good": 12,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 25,
+      "WeightedScore": "2.80",
+      "Percentage": "70.00%"
+    },
+    "Interaction_6": {
+      "Excellent": 11,
+      "Very Good": 12,
+      "Good": 13,
+      "Average": 2,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.84",
+      "Percentage": "71.05%"
+    },
+    "Punctuality_7": {
+      "Excellent": 12,
+      "Very Good": 9,
+      "Good": 13,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.74",
+      "Percentage": "68.42%"
+    },
+    "Punctuality_8": {
+      "Excellent": 18,
+      "Very Good": 8,
+      "Good": 12,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.16",
+      "Percentage": "78.95%"
+    },
+    "Punctuality_9": {
+      "Excellent": 11,
+      "Very Good": 10,
+      "Good": 13,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.71",
+      "Percentage": "67.76%"
+    },
+    "Punctuality_10": {
+      "Excellent": 21,
+      "Very Good": 9,
+      "Good": 8,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.34",
+      "Percentage": "83.55%"
+    },
+    "Punctuality_11": {
+      "Excellent": 12,
+      "Very Good": 8,
+      "Good": 14,
+      "Average": 4,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.74",
+      "Percentage": "68.42%"
+    },
+    "Any Other Suggestion_4": {
+      "Excellent": 2,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 2,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_1": {
+      "Excellent": 3,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 3,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_2": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_3": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_5": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_6": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_7": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_8": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_9": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_10": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Any Other Suggestion_11": {
+      "Excellent": 1,
+      "Very Good": 0,
+      "Good": 0,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 1,
+      "WeightedScore": "4.00",
+      "Percentage": "100.00%"
+    },
+    "Practical Explanation": {
+      "Excellent": 71,
+      "Very Good": 54,
+      "Good": 50,
+      "Average": 12,
+      "Poor": 3,
+      "TotalResponses": 190,
+      "WeightedScore": "2.94",
+      "Percentage": "73.42%"
+    },
+    "Practical Demonstration": {
+      "Excellent": 75,
+      "Very Good": 44,
+      "Good": 58,
+      "Average": 9,
+      "Poor": 4,
+      "TotalResponses": 190,
+      "WeightedScore": "2.93",
+      "Percentage": "73.29%"
+    },
+    "Query Solving": {
+      "Excellent": 74,
+      "Very Good": 40,
+      "Good": 64,
+      "Average": 6,
+      "Poor": 6,
+      "TotalResponses": 190,
+      "WeightedScore": "2.89",
+      "Percentage": "72.37%"
+    },
+    "Practical Explanation_1": {
+      "Excellent": 14,
+      "Very Good": 14,
+      "Good": 9,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.08",
+      "Percentage": "76.97%"
+    },
+    "Practical Demonstration_1": {
+      "Excellent": 17,
+      "Very Good": 10,
+      "Good": 10,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "3.11",
+      "Percentage": "77.63%"
+    },
+    "Query Solving_1": {
+      "Excellent": 18,
+      "Very Good": 8,
+      "Good": 11,
+      "Average": 1,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.13",
+      "Percentage": "78.29%"
+    },
+    "Practical Explanation_2": {
+      "Excellent": 10,
+      "Very Good": 13,
+      "Good": 11,
+      "Average": 3,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.74",
+      "Percentage": "68.42%"
+    },
+    "Practical Demonstration_2": {
+      "Excellent": 10,
+      "Very Good": 10,
+      "Good": 14,
+      "Average": 2,
+      "Poor": 2,
+      "TotalResponses": 38,
+      "WeightedScore": "2.63",
+      "Percentage": "65.79%"
+    },
+    "Query Solving_2": {
+      "Excellent": 9,
+      "Very Good": 8,
+      "Good": 17,
+      "Average": 2,
+      "Poor": 2,
+      "TotalResponses": 38,
+      "WeightedScore": "2.53",
+      "Percentage": "63.16%"
+    },
+    "Practical Explanation_3": {
+      "Excellent": 23,
+      "Very Good": 8,
+      "Good": 6,
+      "Average": 0,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "3.37",
+      "Percentage": "84.21%"
+    },
+    "Practical Demonstration_3": {
+      "Excellent": 23,
+      "Very Good": 10,
+      "Good": 5,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.47",
+      "Percentage": "86.84%"
+    },
+    "Query Solving_3": {
+      "Excellent": 24,
+      "Very Good": 8,
+      "Good": 6,
+      "Average": 0,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "3.47",
+      "Percentage": "86.84%"
+    },
+    "Practical Explanation_4": {
+      "Excellent": 12,
+      "Very Good": 9,
+      "Good": 14,
+      "Average": 3,
+      "Poor": 0,
+      "TotalResponses": 38,
+      "WeightedScore": "2.79",
+      "Percentage": "69.74%"
+    },
+    "Practical Demonstration_4": {
+      "Excellent": 11,
+      "Very Good": 9,
+      "Good": 15,
+      "Average": 2,
+      "Poor": 1,
+      "TotalResponses": 38,
+      "WeightedScore": "2.71",
+      "Percentage": "67.76%"
+    },
+    "Query Solving_4": {
+      "Excellent": 10,
+      "Very Good": 9,
+      "Good": 16,
+      "Average": 1,
+      "Poor": 2,
+      "TotalResponses": 38,
+      "WeightedScore": "2.63",
+      "Percentage": "65.79%"
+    },
+    "Final Feedback": "77.26%"
+  }
+}
